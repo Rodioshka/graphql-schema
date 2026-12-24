@@ -1,0 +1,20 @@
+customerInfo:
+  title: Профиль
+  description: Основные сведения о клиенте
+  category: Клиент
+  fields:
+    firstName: {title: Имя, example: Анна}
+    lastName: Фамилия
+    address:
+      title: Адрес
+      fields:
+        city: {title: Город, example: Казань}
+customerActivity:
+  title: Активность
+  category: Клиент
+  arguments:
+    limit: {description: Максимум записей}
+    filter: {example: {kinds: [LOGIN], active: true}}
+customerSettings:
+  title: Настройки
+  category: Клиент

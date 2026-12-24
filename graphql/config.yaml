@@ -1,0 +1,7 @@
+methods:
+  - name: customerById
+    title: Профиль клиента
+    schema: customer.graphql
+  - name: productById
+    title: Карточка продукта
+    schema: product.graphql

@@ -1,0 +1,111 @@
+type Query { customerById(userid: ID!): Customer }
+type Address { city: String street: String house: String }
+type Info { firstName: String lastName: String birthDate: String address: Address oldName: String @deprecated(reason: "Используйте firstName") }
+enum Kind { LOGIN PAYMENT LOGOUT }
+input Filter { kinds: [Kind!]! active: Boolean }
+type Activity { activityType: Kind activityDate: String device: Device }
+type Device { model: String os: String }
+type Settings { language: String notifications: Boolean }
+type Metric { value: Float updatedAt: String source: String }
+type Customer {
+  customerInfo: Info
+  customerActivity(limit: Int = 10, filter: Filter, kind: Kind): [Activity!]
+  customerSettings: Settings
+  balanceToday: Metric
+  balanceYesterday: Metric
+  balanceWeek: Metric
+  balanceMonth: Metric
+  balanceQuarter: Metric
+  balanceYear: Metric
+  balancePreviousWeek: Metric
+  balancePreviousMonth: Metric
+  balancePreviousYear: Metric
+  balanceLifetime: Metric
+  trafficToday: Metric
+  trafficYesterday: Metric
+  trafficWeek: Metric
+  trafficMonth: Metric
+  trafficQuarter: Metric
+  trafficYear: Metric
+  trafficPreviousWeek: Metric
+  trafficPreviousMonth: Metric
+  trafficPreviousYear: Metric
+  trafficLifetime: Metric
+  callsToday: Metric
+  callsYesterday: Metric
+  callsWeek: Metric
+  callsMonth: Metric
+  callsQuarter: Metric
+  callsYear: Metric
+  callsPreviousWeek: Metric
+  callsPreviousMonth: Metric
+  callsPreviousYear: Metric
+  callsLifetime: Metric
+  paymentsToday: Metric
+  paymentsYesterday: Metric
+  paymentsWeek: Metric
+  paymentsMonth: Metric
+  paymentsQuarter: Metric
+  paymentsYear: Metric
+  paymentsPreviousWeek: Metric
+  paymentsPreviousMonth: Metric
+  paymentsPreviousYear: Metric
+  paymentsLifetime: Metric
+  bonusesToday: Metric
+  bonusesYesterday: Metric
+  bonusesWeek: Metric
+  bonusesMonth: Metric
+  bonusesQuarter: Metric
+  bonusesYear: Metric
+  bonusesPreviousWeek: Metric
+  bonusesPreviousMonth: Metric
+  bonusesPreviousYear: Metric
+  bonusesLifetime: Metric
+  ordersToday: Metric
+  ordersYesterday: Metric
+  ordersWeek: Metric
+  ordersMonth: Metric
+  ordersQuarter: Metric
+  ordersYear: Metric
+  ordersPreviousWeek: Metric
+  ordersPreviousMonth: Metric
+  ordersPreviousYear: Metric
+  ordersLifetime: Metric
+  subscriptionsToday: Metric
+  subscriptionsYesterday: Metric
+  subscriptionsWeek: Metric
+  subscriptionsMonth: Metric
+  subscriptionsQuarter: Metric
+  subscriptionsYear: Metric
+  subscriptionsPreviousWeek: Metric
+  subscriptionsPreviousMonth: Metric
+  subscriptionsPreviousYear: Metric
+  subscriptionsLifetime: Metric
+  roamingToday: Metric
+  roamingYesterday: Metric
+  roamingWeek: Metric
+  roamingMonth: Metric
+  roamingQuarter: Metric
+  roamingYear: Metric
+  roamingPreviousWeek: Metric
+  roamingPreviousMonth: Metric
+  roamingPreviousYear: Metric
+  roamingLifetime: Metric
+  devicesToday: Metric
+  devicesYesterday: Metric
+  devicesWeek: Metric
+  devicesMonth: Metric
+  devicesQuarter: Metric
+  devicesYear: Metric
+  devicesPreviousWeek: Metric
+  devicesPreviousMonth: Metric
+  devicesPreviousYear: Metric
+  devicesLifetime: Metric
+  visitsToday: Metric
+  visitsYesterday: Metric
+  visitsWeek: Metric
+  visitsMonth: Metric
+  visitsQuarter: Metric
+  visitsYear: Metric
+  visitsLifetime: Metric
+}

@@ -1,0 +1,32 @@
+#graphql-builder{--accent:#087b70;--line:var(--md-default-fg-color--lightest);font-size:.76rem;line-height:1.5;padding-bottom:1rem}
+[data-md-color-scheme=slate] #graphql-builder{--accent:#55daca}
+#graphql-builder :is(header,.bar,.row,.argument){display:flex;align-items:center;gap:.45rem}
+#graphql-builder header{justify-content:space-between;margin-bottom:1rem}
+#graphql-builder h2{margin:0;font-size:1.45rem;font-weight:650;letter-spacing:-.04em}
+#graphql-builder small{color:var(--accent);font-size:.61rem;letter-spacing:.11em;font-weight:700}
+#graphql-builder .panels{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:1rem;align-items:start}
+#graphql-builder section{padding:1rem;border:1px solid var(--line);border-radius:14px}
+#graphql-builder :is(input:not([type=checkbox]),select,textarea){color:inherit;background:var(--md-default-bg-color);border:1px solid var(--line);border-radius:7px;padding:.43rem;width:100%;margin:.32rem 0;font:inherit;min-width:0}
+#graphql-builder input[type=checkbox]{appearance:auto;accent-color:var(--accent);cursor:pointer;flex:none}
+#graphql-builder button{cursor:pointer;color:var(--accent);font-weight:550;padding:.32rem .4rem;border-radius:6px;text-align:left;overflow-wrap:anywhere}
+#graphql-builder button:hover,#graphql-builder .row:hover{background:var(--line)}
+#graphql-builder .bar{flex-wrap:wrap;margin:.45rem 0;font-size:.68rem}
+#graphql-builder #category{width:auto;max-width:100%}
+#graphql-builder .argument label{flex:1;min-width:0}
+#graphql-builder .argument>select{width:auto;align-self:flex-end}
+#graphql-builder .block{border-top:1px solid var(--line);padding:.22rem 0}
+#graphql-builder .row button{flex:1;color:inherit;min-width:0}
+#graphql-builder button[aria-expanded=true]{color:var(--accent)}
+#graphql-builder .hint{font-size:.63rem;opacity:.72;overflow-wrap:anywhere}
+#graphql-builder .inner{margin-left:.25rem;padding-left:.65rem;border-left:2px solid var(--line)}
+#graphql-builder .preview{position:sticky;top:4rem}
+#graphql-builder pre{background:#112634;color:#bdede0;padding:1rem;border-radius:9px;min-height:10rem;max-height:46vh;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font: .7rem/1.65 monospace}
+#graphql-builder #copy,#graphql-builder .active{background:#087b70;color:white}
+#graphql-builder #copy{width:100%;text-align:center;padding:.55rem}
+#graphql-builder #copy:disabled{opacity:.45;cursor:default}
+#graphql-builder #status{white-space:pre-line;overflow-wrap:anywhere;margin:.55rem 0;font-size:.69rem;max-height:15vh;overflow:auto}
+#graphql-builder .ok{color:var(--accent)}
+#graphql-builder .warn{color:var(--md-typeset-color)}
+#graphql-builder.wide{position:fixed;inset:0;overflow:auto;z-index:100;background:var(--md-default-bg-color);padding:2vw}
+#graphql-builder.wide .preview{top:0}
+@media(max-width:850px){#graphql-builder .panels{grid-template-columns:100%}#graphql-builder #tree{max-height:45vh;overflow:auto}}

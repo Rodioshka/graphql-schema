@@ -1,0 +1,19 @@
+site_name: Streaming Platform
+theme:
+  name: material
+  language: ru
+  font: false
+  features: [navigation.instant]
+  palette:
+    - scheme: default
+      primary: teal
+      toggle: {icon: material/weather-night, name: Тёмная тема}
+    - scheme: slate
+      primary: teal
+      toggle: {icon: material/weather-sunny, name: Светлая тема}
+nav:
+  - Конструктор: api/graphql/builder.md
+hooks: [hooks/graphql_generator.py]
+watch: [graphql]
+extra_css: [assets/graphql-builder/builder.css]
+extra_javascript: [assets/graphql-builder/graphql.min.js, assets/graphql-builder/builder.js]

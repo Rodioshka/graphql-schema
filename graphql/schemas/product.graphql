@@ -1,0 +1,4 @@
+type Query { productById(id: ID!): Product }
+type Product { name: String prices(currency: Currency!, regions: [String!]): [Price!] related: Product }
+enum Currency { USD EUR RUB }
+type Price { amount: Float currency: Currency }
